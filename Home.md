@@ -1,0 +1,1 @@
+It's EASY: open `src/index.html` file in your web browser :)
